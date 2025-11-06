@@ -1,0 +1,12 @@
+# Pinned versions (checked in late 2025)
+streamlit==1.51.0
+yfinance==0.2.59
+pandas==2.3.3
+numpy==2.3.4
+scikit-learn==1.7.2
+tensorflow==2.14.1
+pmdarima==2.0.4
+prophet==1.2.1
+plotly==5.16.0
+matplotlib>=3.7
+joblib>=1.2
